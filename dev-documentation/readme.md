@@ -7,3 +7,10 @@
 ```bash
 npm install gsap @gsap/react three @react-three/fiber @react-three/drei @react-three/postprocessing
 ```
+
+- install tailwind css for veet 
+```bash
+npm install tailwindcss @tailwindcss/vite
+```
+- do changes to the index css to import tailwind
+- then define css designs for base html and body
