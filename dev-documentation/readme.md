@@ -14,3 +14,8 @@ npm install tailwindcss @tailwindcss/vite
 ```
 - do changes to the index css to import tailwind
 - then define css designs for base html and body
+- modify the idnex.css to include all configs
+
+- public folder in root contains the assets needed like images
+
+## Hero Section
